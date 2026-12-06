@@ -1,7 +1,7 @@
 ---
 title: "Members"
-editor: 
-  markdown: 
+editor:
+  markdown:
     wrap: 72
 format:
   html:
@@ -18,55 +18,24 @@ format:
 
 #### RAB Liaison
 
-![](members_2025-2026/headshots/xs-zhang-headshot.png){style="float:left; margin-right: 15px;"
-width="100"} Summer Zhang\
-Senior Biostatistician\
-Vertex Pharmaceuticals\
-\
-\
-\
-
-------------------------------------------------------------------------
-
-#### CENS Co-Chairs 2025-2026
-
-:::: {.columns}
-
-::: {.column width="56%"}
-![](members_2025-2026/headshots/cl-brantner-headshot.png){style="float:left; margin-right: 15px;"
-width="100"} Carly Brantner\
-Assistant Professor\
-Department of Biostatistics and Bioinformatics\
-Duke University\
-:::
-
-::: {.column width="1%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="43%"}
-![](members_2025-2026/headshots/g-hettinger-headshot.png){style="float:left; margin-right: 15px;"
-width="100"} Gary Hettinger\
+![](members_2026-2027/headshots/gary-hettinger-headshot.png){style="float:left; margin-right: 15px;" width="100"} Gary Hettinger\
 Assistant Professor\
 Department of Population Health\
 NYU Grossman School of Medicine\
-:::
-
-::::
-
+\
+\
 
 ------------------------------------------------------------------------
 
-#### Steering Committee 2025-2026
+#### CENS Co-Chairs 2026-2027
 
 :::: {.columns}
 
 ::: {.column width="56%"}
-![](members_2025-2026/headshots/jr-bassler-headshot.png){style="float:left; margin-right: 15px;"
-width="100"} John Bassler\
-Clinical Database Manager II, Center for AIDS Research\
-DrPH Candidate, Department of Biostatistics\
-University of Alabama at Birmingham\
+![](members_2026-2027/headshots/ashley-mullan-headshot.png){style="float:left; margin-right: 15px;" width="100"} Ashley Mullan\
+Ph.D. Student\
+Department of Biostatistics\
+Vanderbilt University\
 :::
 
 ::: {.column width="1%"}
@@ -74,48 +43,67 @@ University of Alabama at Birmingham\
 :::
 
 ::: {.column width="43%"}
-![](members_2025-2026/headshots/ae-mullan-headshot.png){style="float:left; margin-right: 15px;"
-width="100"} Ashley Mullan \
-Ph.D. Student \
-Department of Biostatistics \
-Vanderbilt University \
-*Media Committee*
+![](members_2026-2027/headshots/john-bassler-headshot.png){style="float:left; margin-right: 15px;" width="100"} John Bassler\
+Clinical Database Manager II\
+Center for AIDS Research\
+University of Alabama at Birmingham\
 :::
 
 ::::
 
 ------------------------------------------------------------------------
 
-#### CENS Members 2025-2026
+#### CENS Members 2026-2027
 
-![](members_2025-2026/headshots/KAH_Webb_headshot.png){style="float:left; margin-right: 15px;"
-width="100"} Kimberly Webb\
-Assistant Professor of Medicine \
-University of Pittsburgh \
+![](members_2026-2027/headshots/irving-angeles-headshot.png){style="float:left; margin-right: 15px;" width="100"} Irving Angeles\
+Biostatistician\
+Women and Infants Hospital\
+Department of Obstetrics and Gynecology
+\
+\
+\
+\
+![](members_2026-2027/headshots/neelakshi-chatterjee-headshot.png){style="float:left; margin-right: 15px;" width="100"} Neelakshi Chatterjee\
+Assistant Professor\
+Department of Biostatistics, Epidemiology, and Environmental Sciences\
+Jiann-Ping Hsu College of Public Health, Georgia Southern University
+\
+\
+\
+\
+![](members_2026-2027/headshots/tommy-cheng-headshot.png){style="float:left; margin-right: 15px;" width="100"} Chak Kwong (Tommy) Cheng\
+PhD Candidate\
+Department of Biostatistics\
+University of Illinois Chicago
+\
+\
+\
+\
+![](members_2026-2027/headshots/agnes-duah-headshot.png){style="float:left; margin-right: 15px;" width="100"} Agnes Duah\
+PhD Student\
+Indiana University Bloomington\
 *Media Committee*
 \
 \
 \
 \
-![](members_2025-2026/headshots/jr-xiong-headshot.png){style="float:left; margin-right: 15px;"
-width="100"} Ruby Xiong\
-Ph.D. Candidate \
-Department of Biostatistics \
-Vanderbilt University 
+![](members_2026-2027/headshots/yiyan-hao-headshot.png){style="float:left; margin-right: 15px;" width="100"} Yiyan Hao\
+PhD Candidate\
+University of Pennsylvania\
+*Media Committee*
 \
 \
 \
 \
-![](members_2025-2026/headshots/m-mccabe-headshot.png){style="float:left; margin-right: 15px;"
-width="100"} Megan McCabe\
-Assistant Professor \
-Department of Biostatistics \
-University of Alabama at Birmingham
+![](members_2026-2027/headshots/cassi-hung-headshot.png){style="float:left; margin-right: 15px;" width="100"} Cassi Hung\
+PhD Student\
+Department of Biostatistics\
+Johns Hopkins University
 \
 \
 \
 \
-![](members_2025-2026/headshots/j-joseph-headshot.png){style="float:left; margin-right: 15px;" width="100"} Jamie Joseph\
+![](members_2026-2027/headshots/jamie-joseph-headshot.png){style="float:left; margin-right: 15px;" width="100"} Jamie Joseph\
 Assistant Scientist, Henry Ford Health\
 Assistant Professor, Michigan State University\
 *Media Committee*
@@ -123,38 +111,51 @@ Assistant Professor, Michigan State University\
 \
 \
 \
-![](members_2025-2026/headshots/ya-zhang-headshot.png){style="float:left; margin-right: 15px;" width="100"} Amy Zhang\
-PhD Candidate \
-Department of Biostatistics \
-Boston University \
+![](members_2026-2027/headshots/anusha-natarajan-headshot.png){style="float:left; margin-right: 15px;" width="100"} Anusha Natarajan\
+Data Analyst\
+Elsevier
+\
+\
+\
+\
+\
+![](members_2026-2027/headshots/adeeba-tak-headshot.png){style="float:left; margin-right: 15px;" width="100"} Adeeba Tak\
+Biostatistician\
+Division of Computational Medicine\
+Stanford University
+\
+\
+\
+\
+![](members_2026-2027/headshots/kosta-tsingas-headshot.png){style="float:left; margin-right: 15px;" width="100"} Konstantinos (Kosta) Tsingas\
+PhD Candidate\
+Department of Biostatistics, Epidemiology, and Informatics\
+University of Pennsylvania
+\
+\
+\
+\
+![](members_2026-2027/headshots/jesus-vazquez-headshot.png){style="float:left; margin-right: 15px;" width="100"} Jesus Vazquez\
+Provost Postdoctoral Fellow in Biostatistics\
+Johns Hopkins University\
 *Media Committee*
 \
 \
 \
 \
-![](members_2025-2026/headshots/i-angeles-headshot.png){style="float:left; margin-right: 15px
-;" width="100"} Irving Angeles \
-Biostatistician \
-Women and Infants Hospital \
-Department of Obstetrics and Gynecology \
+![](members_2026-2027/headshots/yiran-wang-headshot.png){style="float:left; margin-right: 15px;" width="100"} Yiran Wang\
+Postdoctoral Fellow\
+Institute of Public Health, Management and Evaluation\
+University of Toronto
 \
 \
 \
 \
-![](members_2025-2026/headshots/ckt-cheng-headshot.png){style="float:left; margin-right: 15px;" width="100"}
-Chak Kwong (Tommy) Cheng \
-PhD Candidate \
-Department of Biostatistics \
-University of Illinois Chicago
-\
-\
-\
-\
-![](members_2025-2026/headshots/k-tsingas-headshot.png){style="float:left; margin-right: 15px;" width="100"}
-Konstantinos (Kosta) Tsingas \
-PhD Candidate \
-Department of Biostatistics, Epidemiology, and Informatics \
-University of Pennsylvania
+![](members_2026-2027/headshots/amy-zhang-headshot.png){style="float:left; margin-right: 15px;" width="100"} Amy Zhang\
+PhD Candidate\
+Department of Biostatistics\
+Boston University\
+*Media Committee*
 \
 \
 \
@@ -166,14 +167,23 @@ University of Pennsylvania
 
 ::: {layout-ncol="2"}
 
-**2024-2025** 
+**2025-2026**
+Co-Chairs: Carly Brantner, Gary Hettinger
+
+Steering Committee: John Bassler, Ashley Mullan
+
+RAB Liaison: Xingruo (Summer) Zhang
+
+Members: Irving Angeles, Chak Kwong (Tommy) Cheng, Jamie Joseph, Megan McCabe, Konstantinos (Kosta) Tsingas, Kimberly Webb, Jiangmei (Ruby) Xiong, Amy Zhang
+
+**2024-2025**
 Co-Chairs: Siddhesh Kulkarni, Xingruo (Summer) Zhang
 
 Steering Committee: Carly Brantner, Gary Hettinger
 
-RAB Liaison: Melissa Smith 
+RAB Liaison: Melissa Smith
 
-Members: John Bassler, Megan McCabe, Ashley Mullan, Robert Tumasian III, Kimberly Webb, Jiangmei (Ruby) Xiong 
+Members: John Bassler, Megan McCabe, Ashley Mullan, Robert Tumasian III, Kimberly Webb, Jiangmei (Ruby) Xiong
 
 **2023-2024** Member A, Member B, Member C, Member D, Member E, Member
 F, Member G, Member H, Member I, Member J
