@@ -51,6 +51,33 @@ University of Alabama at Birmingham\
 
 ::::
 
+
+------------------------------------------------------------------------
+
+#### Steering Committee 2026-2027
+
+:::: {.columns}
+
+::: {.column width="56%"}
+![](members_2026-2027/headshots/tommy-cheng-headshot.png){style="float:left; margin-right: 15px;" width="100"} Chak Kwong (Tommy) Cheng\
+PhD Candidate\
+Department of Biostatistics\
+University of Illinois Chicago
+:::
+
+::: {.column width="1%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="43%"}
+![](members_2026-2027/headshots/kosta-tsingas-headshot.png){style="float:left; margin-right: 15px;" width="100"} Konstantinos (Kosta) Tsingas\
+PhD Candidate\
+Department of Biostatistics, Epidemiology, and Informatics\
+University of Pennsylvania
+:::
+
+::::
+
 ------------------------------------------------------------------------
 
 #### CENS Members 2026-2027
@@ -67,14 +94,6 @@ Department of Obstetrics and Gynecology
 Assistant Professor\
 Department of Biostatistics, Epidemiology, and Environmental Sciences\
 Jiann-Ping Hsu College of Public Health, Georgia Southern University
-\
-\
-\
-\
-![](members_2026-2027/headshots/tommy-cheng-headshot.png){style="float:left; margin-right: 15px;" width="100"} Chak Kwong (Tommy) Cheng\
-PhD Candidate\
-Department of Biostatistics\
-University of Illinois Chicago
 \
 \
 \
@@ -119,14 +138,6 @@ Elsevier
 Biostatistician\
 Division of Computational Medicine\
 Stanford University
-\
-\
-\
-\
-![](members_2026-2027/headshots/kosta-tsingas-headshot.png){style="float:left; margin-right: 15px;" width="100"} Konstantinos (Kosta) Tsingas\
-PhD Candidate\
-Department of Biostatistics, Epidemiology, and Informatics\
-University of Pennsylvania
 \
 \
 \
