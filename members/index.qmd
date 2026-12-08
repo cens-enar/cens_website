@@ -82,7 +82,6 @@ University of Illinois Chicago
 ![](members_2026-2027/headshots/agnes-duah-headshot.png){style="float:left; margin-right: 15px;" width="100"} Agnes Duah\
 PhD Student\
 Indiana University Bloomington\
-*Media Committee*
 \
 \
 \
@@ -90,7 +89,6 @@ Indiana University Bloomington\
 ![](members_2026-2027/headshots/yiyan-hao-headshot.png){style="float:left; margin-right: 15px;" width="100"} Yiyan Hao\
 PhD Candidate\
 University of Pennsylvania\
-*Media Committee*
 \
 \
 \
@@ -106,7 +104,6 @@ Johns Hopkins University
 ![](members_2026-2027/headshots/jamie-joseph-headshot.png){style="float:left; margin-right: 15px;" width="100"} Jamie Joseph\
 Assistant Scientist, Henry Ford Health\
 Assistant Professor, Michigan State University\
-*Media Committee*
 \
 \
 \
@@ -114,7 +111,6 @@ Assistant Professor, Michigan State University\
 ![](members_2026-2027/headshots/anusha-natarajan-headshot.png){style="float:left; margin-right: 15px;" width="100"} Anusha Natarajan\
 Data Analyst\
 Elsevier
-\
 \
 \
 \
@@ -138,7 +134,6 @@ University of Pennsylvania
 ![](members_2026-2027/headshots/jesus-vazquez-headshot.png){style="float:left; margin-right: 15px;" width="100"} Jesus Vazquez\
 Provost Postdoctoral Fellow in Biostatistics\
 Johns Hopkins University\
-*Media Committee*
 \
 \
 \
@@ -155,7 +150,6 @@ University of Toronto
 PhD Candidate\
 Department of Biostatistics\
 Boston University\
-*Media Committee*
 \
 \
 \
